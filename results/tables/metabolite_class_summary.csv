@@ -1,0 +1,12 @@
+metabolite_class,total_tested,significant,up_in_t2dm,down_in_t2dm,median_log2fc_sig,pct_significant
+Triacylglycerols — TAG (M6),407,395,7,388,-4.091,97.1
+Glycerophospholipids (M6),212,102,24,78,-0.4,48.1
+Sphingolipids & Ceramides (M6),102,80,44,36,0.339,78.4
+Diacylglycerols — DAG (M6),56,50,45,5,0.595,89.3
+Organic & Hydroxy Acids (M3),66,35,25,10,0.446,53.0
+Free Fatty Acids (M6),31,28,27,1,0.882,90.3
+Free Fatty Acids (M2),56,27,9,18,-0.502,48.2
+Amino Acids & Nucleosides (M1),103,24,20,4,0.349,23.3
+Sterols & Cholesteryl Esters (M6),21,17,0,17,-2.246,81.0
+Bile Acids (M2),42,10,5,5,-0.113,23.8
+Carbohydrates & Polyols (M3),5,3,3,0,1.075,60.0
